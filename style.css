@@ -1,0 +1,65 @@
+body {
+    height: 100vh;
+     font-family: "Roboto Slab", serif;
+     display: flex;
+    background-color: rgb(238, 232, 220);
+    /* flex-direction:row; */
+    justify-content: center;
+    align-items: center;
+}
+
+.tarjeta-contenedor {
+    position: relative;
+    border: 1px solid white;
+    width: 450px;
+    border-radius: 5%;
+}
+
+.foto-usuario img {
+    border-radius: 50%;
+    width: 80px;
+    border: 6px solid white;
+}
+
+.tarjeta {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+}
+
+.foto-usuario {
+    position: absolute;
+    left: 103px;
+    top: 20px;
+}
+
+.tarjeta-contenido {
+    padding: 60px 40px 20px 40px;
+}
+
+.tarjeta-contenido .ocupacion {
+    font-size: 11px;
+    font-weight: 700;
+    color:rgb(33, 33, 200, 0.861);
+    text-align: right;
+}
+
+.tarjeta-contenido .nombre-completo {
+    margin: 0;
+    padding-top: 10px;
+}
+
+.descripción {
+    margin: 0;
+    padding-top: 10px;
+}
+
+.redes-sociales nav{
+    width: 100px;
+    padding-top: 12px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.tarjeta-foto{
+    background-image: url(assets/prog.jpg)
+}
